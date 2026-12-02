@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUHAMMED MURSHID P | Aspiring Cloud &amp; DevOps Engineer</title>
+  <meta name="description" content="Personal portfolio of Muhammed Murshid P, an aspiring Cloud &amp; DevOps Engineer from Kerala, India. Exploring AWS, Linux, DevOps, automation, and modern cloud infrastructure.">
+  <meta name="author" content="Muhammed Murshid P">
+  <meta name="theme-color" content="#080B0A">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MUHAMMED MURSHID P | Aspiring Cloud &amp; DevOps Engineer">
+  <meta property="og:description" content="Computer Science graduate passionate about Cloud Computing, AWS, Linux, DevOps, infrastructure management, and automation.">
+  <meta property="og:image" content="images/profile.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Typography (with clean system font fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Minimal Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo">
+        <span class="preloader__bracket">[</span>
+        <span class="preloader__brand">MURSHID<span>.P</span></span>
+        <span class="preloader__bracket">]</span>
+      </div>
+      <div class="preloader__bar">
+        <div class="preloader__progress"></div>
+      </div>
+      <p class="preloader__status">INITIALIZING CLOUD INTERFACE...</p>
+    </div>
+  </div>
+
+  <!-- Custom Desktop Neon Cursor -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Ambient Futuristic Background Layers -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <canvas id="particle-canvas" class="bg-canvas"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-circuit"></div>
+    <div class="bg-glow bg-glow--top"></div>
+    <div class="bg-glow bg-glow--mid"></div>
+    <div class="bg-glow bg-glow--bottom"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="site-header" class="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav__logo" aria-label="MURSHID.P Home">
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+        <span>MURSHID<span class="accent">.P</span></span>
+      </a>
+
+      <ul id="nav-menu" class="nav__menu" role="list">
+        <li><a href="#home" class="nav__link is-active" data-section="home">HOME</a></li>
+        <li><a href="#about" class="nav__link" data-section="about">ABOUT</a></li>
+        <li><a href="#skills" class="nav__link" data-section="skills">SKILLS</a></li>
+        <li><a href="#aws" class="nav__link" data-section="aws">AWS</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">PROJECTS</a></li>
+        <li><a href="#education" class="nav__link" data-section="education">EDUCATION</a></li>
+        <li><a href="#certifications" class="nav__link" data-section="certifications">CERTIFICATIONS</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">CONTACT</a></li>
+      </ul>
+
+      <button
+        id="nav-toggle"
+        class="nav__toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__eyebrow">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>HELLO, I'M</span>
+          </div>
+
+          <h1 class="hero__title">MUHAMMED MURSHID P</h1>
+
+          <p class="hero__role">Aspiring Cloud &amp; DevOps Engineer</p>
+
+          <div class="hero__rotator" aria-live="polite">
+            <span class="rotator__prefix">&gt;_</span>
+            <span id="rotating-role" class="rotator__text">Cloud Computing Enthusiast</span>
+            <span class="rotator__cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero__intro">
+            I am a Computer Science graduate passionate about Cloud Computing and DevOps engineering. I enjoy exploring cloud infrastructure, Linux environments, automation and modern deployment technologies while continuously improving my technical skills.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary" data-interactive>
+              <span>Explore Projects</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+
+            <a
+              id="download-cv-btn"
+              href="assets/Murshid_CV.pdf"
+              download="Muhammed_Murshid_P_CV.pdf"
+              class="btn btn--secondary"
+              data-interactive
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Download CV</span>
+            </a>
+
+            <a href="#contact" class="btn btn--ghost" data-interactive>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="meta-chip">
+              <span class="meta-chip__label">REGION</span>
+              <span class="meta-chip__value">Kerala, India</span>
+            </div>
+            <div class="meta-chip">
+              <span class="meta-chip__label">FOCUS</span>
+              <span class="meta-chip__value">AWS · Linux · DevOps</span>
+            </div>
+            <div class="meta-chip">
+              <span class="meta-chip__label">STATUS</span>
+              <span class="meta-chip__value">Open to Opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="150">
+          <div class="portrait-frame">
+            <!-- Futuristic HUD Corners -->
+            <span class="hud-corner hud-corner--tl" aria-hidden="true"></span>
+            <span class="hud-corner hud-corner--tr" aria-hidden="true"></span>
+            <span class="hud-corner hud-corner--bl" aria-hidden="true"></span>
+            <span class="hud-corner hud-corner--br" aria-hidden="true"></span>
+
+            <!-- Animated Scanning Line -->
+            <div class="scan-line" aria-hidden="true"></div>
+
+            <!-- Telemetry Label -->
+            <div class="portrait-hud-top" aria-hidden="true">
+              <span>NODE // CLOUD-DEVOPS</span>
+              <span>SYS: ONLINE</span>
+            </div>
+
+            <div class="portrait-image-wrap">
+              <img
+                src="images/profile.png"
+                alt="Abstract futuristic cloud computing and DevOps infrastructure illustration for Muhammed Murshid P"
+                class="portrait-image"
+                width="520"
+                height="520"
+              >
+            </div>
+
+            <div class="portrait-hud-bottom" aria-hidden="true">
+              <span>EC2 · VPC · LINUX · DEVOPS</span>
+            </div>
+
+            <!-- Floating AWS & DevOps Technology Icons -->
+            <div class="float-badge float-badge--aws" title="AWS Cloud">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M17.5 19H9a5 5 0 1 1 1.1-9.88A6 6 0 0 1 21 12.5a3.5 3.5 0 0 1-3.5 6.5Z" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>AWS</span>
+            </div>
+
+            <div class="float-badge float-badge--linux" title="Linux Environment">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="3"/>
+                <path d="M8 10l3 2.5L8 15M13 15h4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Linux</span>
+            </div>
+
+            <div class="float-badge float-badge--git" title="Git &amp; Version Control">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="6" cy="6" r="2.5"/>
+                <circle cx="18" cy="8" r="2.5"/>
+                <circle cx="6" cy="18" r="2.5"/>
+                <path d="M6 8.5v7M8.5 6.5c4 0 7 1 9.5 1.5" stroke-linecap="round"/>
+              </svg>
+              <span>Git</span>
+            </div>
+
+            <div class="float-badge float-badge--devops" title="DevOps &amp; Automation">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="7" stroke-dasharray="12 4"/>
+                <circle cx="12" cy="12" r="2.5"/>
+              </svg>
+              <span>DevOps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // PROFILE OVERVIEW</span>
+          <h2 class="section-title">ABOUT ME</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__visual reveal">
+            <div class="glass-card about-terminal">
+              <div class="terminal-bar">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="terminal-title">murshid@cloud-node:~</span>
+              </div>
+              <div class="terminal-body">
+                <div class="terminal-line"><span class="t-prompt">$</span> whoami</div>
+                <div class="terminal-out">muhammed_murshid_p</div>
+
+                <div class="terminal-line"><span class="t-prompt">$</span> cat profile.json</div>
+                <pre class="terminal-json">{
+  "role": "Aspiring Cloud &amp; DevOps Engineer",
+  "degree": "B.Tech Computer Science",
+  "location": "Kerala, India",
+  "focus": [
+    "AWS Fundamentals",
+    "Linux Administration",
+    "Git &amp; Automation"
+  ]
+}</pre>
+                <div class="terminal-line"><span class="t-prompt">$</span> uptime --learning</div>
+                <div class="terminal-out t-green">Continuous growth mode active <span class="blink-block" aria-hidden="true"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content reveal" data-delay="120">
+            <div class="about__text glass-card">
+              <p>
+                I am a Computer Science graduate with a strong interest in Cloud Computing and DevOps engineering. I have foundational knowledge of AWS services, Linux, Git, GitHub and cloud infrastructure concepts.
+              </p>
+              <p>
+                I am passionate about exploring cloud technologies, automation, CI/CD pipelines and modern deployment practices. I enjoy learning new technologies, solving technical problems and developing practical solutions.
+              </p>
+              <p>
+                My goal is to grow as a Cloud &amp; DevOps Engineer and contribute to building scalable, reliable and efficient technology solutions.
+              </p>
+            </div>
+
+            <div class="about__cards">
+              <article class="info-card glass-card" data-tilt data-interactive>
+                <div class="info-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-card__label">EDUCATION</span>
+                  <h3 class="info-card__value">B.Tech Computer Science</h3>
+                </div>
+              </article>
+
+              <article class="info-card glass-card" data-tilt data-interactive>
+                <div class="info-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M17.5 19H9a5 5 0 1 1 1.1-9.88A6 6 0 0 1 21 12.5a3.5 3.5 0 0 1-3.5 6.5Z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-card__label">CAREER INTEREST</span>
+                  <h3 class="info-card__value">Cloud &amp; DevOps</h3>
+                </div>
+              </article>
+
+              <article class="info-card glass-card" data-tilt data-interactive>
+                <div class="info-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                    <circle cx="12" cy="11" r="2.2"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-card__label">LOCATION</span>
+                  <h3 class="info-card__value">Kerala, India</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // CAPABILITIES MATRIX</span>
+          <h2 class="section-title">TECHNICAL EXPERTISE</h2>
+          <p class="section-subtitle">
+            Structured across foundational engineering skills and cloud technologies I am actively learning—without inflated metrics.
+          </p>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <!-- Skill Legend & Category Filters -->
+        <div class="skills__controls reveal">
+          <div class="skills__filters" role="tablist" aria-label="Filter skills by category">
+            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="cloud" role="tab" aria-selected="false">Cloud Computing</button>
+            <button class="filter-btn" type="button" data-filter="devops" role="tab" aria-selected="false">DevOps Tools</button>
+            <button class="filter-btn" type="button" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+            <button class="filter-btn" type="button" data-filter="other" role="tab" aria-selected="false">Other Knowledge</button>
+          </div>
+
+          <div class="skills__legend" aria-label="Skill proficiency distinction">
+            <span class="legend-item">
+              <span class="badge-dot badge-dot--foundational"></span> Foundational Knowledge
+            </span>
+            <span class="legend-item">
+              <span class="badge-dot badge-dot--learning"></span> Currently Learning
+            </span>
+          </div>
+        </div>
+
+        <div class="skills__categories">
+          <!-- CLOUD COMPUTING -->
+          <div class="skill-group reveal" data-category="cloud">
+            <div class="skill-group__head">
+              <h3 class="skill-group__title">CLOUD COMPUTING</h3>
+              <span class="skill-group__tag tag--learning">Currently Learning</span>
+            </div>
+            <div class="skill-grid">
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="4" y="4" width="16" height="16" rx="2"/>
+                    <rect x="9" y="9" width="6" height="6"/>
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>AWS EC2</h4>
+                  <span class="skill-level skill-level--learning">Currently Learning</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 7c0-1.66 3.58-3 8-3s8 1.34 8 3v10c0 1.66-3.58 3-8 3s-8-1.34-8-3V7z"/>
+                    <path d="M4 7c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>AWS S3</h4>
+                  <span class="skill-level skill-level--learning">Currently Learning</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z"/>
+                    <circle cx="12" cy="11" r="2.2"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>AWS IAM</h4>
+                  <span class="skill-level skill-level--learning">Currently Learning</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2" stroke-dasharray="3 2"/>
+                    <circle cx="8" cy="12" r="2"/>
+                    <circle cx="16" cy="12" r="2"/>
+                    <path d="M10 12h4"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>AWS VPC</h4>
+                  <span class="skill-level skill-level--learning">Currently Learning</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M3 12h4l3-7 4 14 3-7h4"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>AWS CloudWatch</h4>
+                  <span class="skill-level skill-level--learning">Currently Learning</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- DEVOPS TOOLS -->
+          <div class="skill-group reveal" data-category="devops">
+            <div class="skill-group__head">
+              <h3 class="skill-group__title">DEVOPS TOOLS</h3>
+              <span class="skill-group__tag tag--mixed">Foundational &amp; Exploring</span>
+            </div>
+            <div class="skill-grid">
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="6" cy="6" r="2.5"/>
+                    <circle cx="18" cy="12" r="2.5"/>
+                    <circle cx="6" cy="18" r="2.5"/>
+                    <path d="M6 8.5v7M8 7l7.5 4"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>Git</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>GitHub</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+                    <path d="M7 9l3 3-3 3M12 15h5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>Linux</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 6h16M4 12h10M4 18h14" stroke-linecap="round"/>
+                    <path d="M17 10l3 2-3 2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>Shell Scripting</h4>
+                  <span class="skill-level skill-level--learning">Currently Learning</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- PROGRAMMING -->
+          <div class="skill-group reveal" data-category="programming">
+            <div class="skill-group__head">
+              <h3 class="skill-group__title">PROGRAMMING</h3>
+              <span class="skill-group__tag tag--foundational">Foundational Knowledge</span>
+            </div>
+            <div class="skill-grid">
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"/>
+                    <path d="M8.5 8h7l-.3 3.5H9l.2 2.5 2.8.8 2.8-.8.2-2"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>HTML</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/>
+                    <path d="M8.5 10.5L12 12l3.5-1.5M12 12v4.5"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>CSS</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M10 15.5c0 1-.6 1.5-1.5 1.5s-1.5-.5-1.5-1.2M13.5 16c.4.7 1.1 1 2 1 1 0 1.8-.5 1.8-1.4 0-1-.8-1.3-1.8-1.7-1-.4-1.7-.7-1.7-1.6 0-.8.7-1.3 1.6-1.3.8 0 1.4.3 1.8.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>JavaScript</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2L4 6.5v11L12 22l8-4.5v-11L12 2z"/>
+                    <path d="M15.5 9.5a4 4 0 1 0 0 5" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>C</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- OTHER KNOWLEDGE -->
+          <div class="skill-group reveal" data-category="other">
+            <div class="skill-group__head">
+              <h3 class="skill-group__title">OTHER KNOWLEDGE</h3>
+              <span class="skill-group__tag tag--foundational">Foundational Knowledge</span>
+            </div>
+            <div class="skill-grid">
+              <article class="skill-card glass-card" data-tilt data-interactive>
+                <div class="skill-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M9 3h3v6H9a3 3 0 0 1 0-6zM12 3h3a3 3 0 0 1 0 6h-3V3zM9 9h3v6H9a3 3 0 0 1 0-6zM12 12a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 15h3v3a3 3 0 0 1-3-3z"/>
+                  </svg>
+                </div>
+                <div class="skill-card__body">
+                  <h4>Figma</h4>
+                  <span class="skill-level skill-level--foundational">Foundational</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== AWS SECTION ==================== -->
+    <section id="aws" class="aws section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // CLOUD ARCHITECTURE LAB</span>
+          <h2 class="section-title">EXPLORING THE AWS CLOUD</h2>
+          <p class="section-subtitle">
+            Core Amazon Web Services I am studying to build secure, observable, and scalable Linux-based deployments.
+          </p>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="aws-grid">
+          <article class="aws-card glass-card reveal" data-tilt data-interactive>
+            <div class="aws-card__top">
+              <div class="aws-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="4" y="4" width="16" height="16" rx="2.5"/>
+                  <rect x="8.5" y="8.5" width="7" height="7" rx="1"/>
+                  <path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/>
+                </svg>
+              </div>
+              <span class="aws-card__badge">Compute</span>
+            </div>
+            <h3>Amazon EC2</h3>
+            <p>
+              Elastic Compute Cloud virtual servers used to provision Linux instances, configure security groups, and run scalable cloud workloads.
+            </p>
+          </article>
+
+          <article class="aws-card glass-card reveal" data-delay="70" data-tilt data-interactive>
+            <div class="aws-card__top">
+              <div class="aws-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 6.5C4 5.12 7.58 4 12 4s8 1.12 8 2.5v11c0 1.38-3.58 2.5-8 2.5s-8-1.12-8-2.5v-11z"/>
+                  <path d="M4 6.5C4 7.88 7.58 9 12 9s8-1.12 8-2.5"/>
+                  <path d="M4 12c0 1.38 3.58 2.5 8 2.5s8-1.12 8-2.5"/>
+                </svg>
+              </div>
+              <span class="aws-card__badge">Storage</span>
+            </div>
+            <h3>Amazon S3</h3>
+            <p>
+              Simple Storage Service for durable object storage, static assets, deployment backups, and bucket-level access controls.
+            </p>
+          </article>
+
+          <article class="aws-card glass-card reveal" data-delay="140" data-tilt data-interactive>
+            <div class="aws-card__top">
+              <div class="aws-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2.5l7.5 3.5v5.5c0 4.8-3.2 8.7-7.5 10-4.3-1.3-7.5-5.2-7.5-10V6L12 2.5z"/>
+                  <path d="M9.5 12l1.8 1.8 3.5-3.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="aws-card__badge">Security</span>
+            </div>
+            <h3>AWS IAM</h3>
+            <p>
+              Identity and Access Management for organizing users, groups, roles, and least-privilege JSON permission policies across AWS resources.
+            </p>
+          </article>
+
+          <article class="aws-card glass-card reveal" data-delay="210" data-tilt data-interactive>
+            <div class="aws-card__top">
+              <div class="aws-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke-dasharray="3.5 2.5"/>
+                  <circle cx="8" cy="12" r="2"/>
+                  <circle cx="16" cy="12" r="2"/>
+                  <path d="M10 12h4"/>
+                </svg>
+              </div>
+              <span class="aws-card__badge">Networking</span>
+            </div>
+            <h3>AWS VPC</h3>
+            <p>
+              Virtual Private Cloud for designing isolated subnets, internet gateways, route tables, and security group boundaries.
+            </p>
+          </article>
+
+          <article class="aws-card glass-card reveal" data-delay="280" data-tilt data-interactive>
+            <div class="aws-card__top">
+              <div class="aws-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M3 13h4l2.5-6 4 11 2.5-5h5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="19" cy="6" r="2"/>
+                </svg>
+              </div>
+              <span class="aws-card__badge">Monitoring</span>
+            </div>
+            <h3>AWS CloudWatch</h3>
+            <p>
+              Cloud observability service for monitoring instance health metrics, system logs, and threshold-based operational alarms.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // SELECTED WORK</span>
+          <h2 class="section-title">FEATURED PROJECTS</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 01 -->
+          <article class="project-card glass-card reveal" data-project="whitecard">
+            <div class="project-card__media">
+              <img
+                src="images/project-whitecard.png"
+                alt="Interface preview for International White Card Global ID System"
+                class="project-card__img"
+                width="640"
+                height="400"
+                loading="lazy"
+              >
+              <div class="project-card__overlay" aria-hidden="true">
+                <span class="project-card__number">PROJECT 01</span>
+              </div>
+            </div>
+
+            <div class="project-card__content">
+              <span class="project-card__eyebrow">PROJECT 01 // DIGITAL IDENTITY</span>
+              <h3 class="project-card__title">International White Card – Global ID System</h3>
+              <p class="project-card__desc">
+                Developed a secure international identification system designed to connect multiple identity documents in a unified digital platform.
+              </p>
+
+              <ul class="project-card__highlights">
+                <li>Links passports, driving licences, and Aadhaar in one unified platform.</li>
+                <li>Digital identity verification and international document access.</li>
+                <li>Identity registration, verification workflows, and dashboard UI design.</li>
+              </ul>
+
+              <div class="project-card__tags" aria-label="Technologies used">
+                <span class="tech-tag">Figma</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">Database Management</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--sm view-project-btn"
+                  data-project-id="whitecard"
+                  data-interactive
+                >
+                  <span>View Details</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-card glass-card reveal" data-delay="120" data-project="hospital">
+            <div class="project-card__media">
+              <img
+                src="images/project-hospital.png"
+                alt="Interface preview for Hospital Management System with AI-assisted X-ray diagnostics"
+                class="project-card__img"
+                width="640"
+                height="400"
+                loading="lazy"
+              >
+              <div class="project-card__overlay" aria-hidden="true">
+                <span class="project-card__number">PROJECT 02</span>
+              </div>
+            </div>
+
+            <div class="project-card__content">
+              <span class="project-card__eyebrow">PROJECT 02 // HEALTHCARE PLATFORM</span>
+              <h3 class="project-card__title">Hospital Management System</h3>
+              <p class="project-card__desc">
+                Developed a multi-feature medical platform designed to improve hospital workflow management.
+              </p>
+
+              <ul class="project-card__highlights">
+                <li>Doctor appointment booking, time-slot selection, and room management.</li>
+                <li>AI-assisted X-ray reading module for basic visual diagnostics.</li>
+                <li>Dedicated interfaces for patients, doctors, and administrators.</li>
+              </ul>
+
+              <div class="project-card__tags" aria-label="Technologies used">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">UI/UX</span>
+                <span class="tech-tag">Database</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--sm view-project-btn"
+                  data-project-id="hospital"
+                  data-interactive
+                >
+                  <span>View Details</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LEARNING JOURNEY TIMELINE ==================== -->
+    <section id="journey" class="journey section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // CONTINUOUS LEARNING PATH</span>
+          <h2 class="section-title">MY CLOUD &amp; DEVOPS JOURNEY</h2>
+          <p class="section-subtitle">
+            An ongoing learning roadmap tracking the foundational skills and cloud concepts I am building step by step.
+          </p>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="timeline" aria-label="Cloud and DevOps learning timeline">
+          <div class="timeline__rail" aria-hidden="true"></div>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"><span>01</span></div>
+            <div class="timeline__card glass-card" data-interactive>
+              <span class="timeline__phase">PHASE 01 // SYSTEM FOUNDATIONS</span>
+              <h3>Learning Linux and shell commands</h3>
+              <p>Practicing directory navigation, file permissions, process inspection, package management, and foundational Bash scripting.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-delay="60">
+            <div class="timeline__marker" aria-hidden="true"><span>02</span></div>
+            <div class="timeline__card glass-card" data-interactive>
+              <span class="timeline__phase">PHASE 02 // VERSION CONTROL</span>
+              <h3>Exploring Git and GitHub</h3>
+              <p>Managing repositories, branching workflows, commits, pull requests, and collaborative source code tracking.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-delay="120">
+            <div class="timeline__marker" aria-hidden="true"><span>03</span></div>
+            <div class="timeline__card glass-card" data-interactive>
+              <span class="timeline__phase">PHASE 03 // CLOUD CONCEPTS</span>
+              <h3>Learning AWS cloud fundamentals</h3>
+              <p>Studying cloud computing models, shared responsibility, regions, availability zones, and core infrastructure design.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-delay="180">
+            <div class="timeline__marker" aria-hidden="true"><span>04</span></div>
+            <div class="timeline__card glass-card" data-interactive>
+              <span class="timeline__phase">PHASE 04 // CORE AWS SERVICES</span>
+              <h3>Understanding EC2, S3, IAM and VPC</h3>
+              <p>Exploring virtual compute instances, object storage buckets, identity policies, and private network isolation.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-delay="240">
+            <div class="timeline__marker" aria-hidden="true"><span>05</span></div>
+            <div class="timeline__card glass-card" data-interactive>
+              <span class="timeline__phase">PHASE 05 // CLOUD OBSERVABILITY</span>
+              <h3>Understanding CloudWatch and system monitoring</h3>
+              <p>Tracking instance health metrics, system logs, and resource performance across cloud environments.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" data-delay="300">
+            <div class="timeline__marker" aria-hidden="true"><span>06</span></div>
+            <div class="timeline__card glass-card" data-interactive>
+              <span class="timeline__phase">PHASE 06 // MODERN WORKFLOWS</span>
+              <h3>Learning deployment and automation concepts</h3>
+              <p>Studying CI/CD pipeline principles, repeatable deployments, monitoring basics, and infrastructure automation practices.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // ACADEMIC BACKGROUND</span>
+          <h2 class="section-title">EDUCATION</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="edu-timeline">
+          <article class="edu-card glass-card reveal" data-tilt data-interactive>
+            <div class="edu-card__badge">2022 – Present</div>
+            <div class="edu-card__content">
+              <span class="edu-card__degree-type">BACHELOR OF TECHNOLOGY</span>
+              <h3>Computer Science and Engineering</h3>
+              <p class="edu-card__institution">MGM Technological Campus, Malappuram.</p>
+              <div class="edu-card__metric">
+                <span class="metric-pill">CGPA: 6.4</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="edu-card glass-card reveal" data-delay="120" data-tilt data-interactive>
+            <div class="edu-card__badge">Higher Secondary</div>
+            <div class="edu-card__content">
+              <span class="edu-card__degree-type">HIGHER SECONDARY EDUCATION</span>
+              <h3>Computer Science</h3>
+              <p class="edu-card__institution">GJHSS Naduvattam.</p>
+              <div class="edu-card__metric">
+                <span class="metric-pill">Percentage: 86%</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS & SOFT SKILLS SECTION ==================== -->
+    <section id="certifications" class="certifications section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 // TRAININGS &amp; STRENGTHS</span>
+          <h2 class="section-title">CERTIFICATIONS &amp; WORKSHOPS</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card glass-card reveal" data-tilt data-interactive>
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+                <path d="M10 18h4"/>
+                <path d="M9.5 9.5L13 6l1.5 1.5L11 11l3.5 3.5L13 16l-3.5-3.5a2.1 2.1 0 0 1 0-3z"/>
+              </svg>
+            </div>
+            <span class="cert-card__type">TRAINING</span>
+            <h3>Flutter Development</h3>
+            <p>Training at Pace Lab.</p>
+          </article>
+
+          <article class="cert-card glass-card reveal" data-delay="90" data-tilt data-interactive>
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2l7 4v5.5c0 4.8-3 8.5-7 10.5-4-2-7-5.7-7-10.5V6l7-4z"/>
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="cert-card__type">WORKSHOP / TRAINING</span>
+            <h3>White Hat Hacking</h3>
+            <p>Ethical Hacking and System Security.</p>
+          </article>
+
+          <article class="cert-card glass-card reveal" data-delay="180" data-tilt data-interactive>
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="7" width="14" height="11" rx="3"/>
+                <path d="M12 3v4M9 12h.01M15 12h.01M9 15h6" stroke-linecap="round"/>
+                <path d="M2 12h3M19 12h3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="cert-card__type">WORKSHOP</span>
+            <h3>CODDE ROBO</h3>
+            <p>Robotics Workshop.</p>
+          </article>
+        </div>
+
+        <!-- Soft Skills Subsection -->
+        <div class="soft-skills-block reveal" data-delay="100">
+          <div class="soft-skills__header">
+            <span class="section-tag">CORE COMPETENCIES</span>
+            <h3 class="soft-skills__title">PROFESSIONAL STRENGTHS</h3>
+          </div>
+
+          <div class="soft-grid">
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 21h4M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"/></svg>
+              </span>
+              <span>Problem Solving</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6" stroke-linecap="round"/></svg>
+              </span>
+              <span>Analytical Thinking</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M16 14c2.6 0 5 1.4 5 4.5" stroke-linecap="round"/></svg>
+              </span>
+              <span>Team Collaboration</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <span>Communication</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 0-15.5-6.3L3 8M3 3v5h5M3 12a9 9 0 0 0 15.5 6.3L21 16M21 21v-5h-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Adaptability</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Quick Learning</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>
+              </span>
+              <span>Time Management</span>
+            </div>
+
+            <div class="soft-card glass-card" data-interactive>
+              <span class="soft-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 6s3-2 10-2 10 2 10 2v13s-3-2-10-2-10 2-10 2V6z"/><path d="M12 4v13"/></svg>
+              </span>
+              <span>Continuous Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">08 // REACH OUT</span>
+          <h2 class="section-title">LET'S CONNECT</h2>
+          <p class="section-subtitle">
+            I am interested in learning opportunities, collaborations and entry-level Cloud &amp; DevOps opportunities. Feel free to connect with me.
+          </p>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Info & Social Channels -->
+          <div class="contact-info reveal">
+            <div class="contact-cards">
+              <div class="contact-item glass-card" data-interactive>
+                <div class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="M3 7l9 6 9-6"/>
+                  </svg>
+                </div>
+                <div class="contact-item__body">
+                  <span class="contact-item__label">EMAIL</span>
+                  <a href="mailto:pmurshid6002@gmail.com" class="contact-item__value">pmurshid6002@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="icon-btn"
+                  aria-label="Copy email address"
+                  title="Copy email"
+                  data-copy="pmurshid6002@gmail.com"
+                  data-interactive
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="contact-item glass-card" data-interactive>
+                <div class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                    <circle cx="12" cy="11" r="2.2"/>
+                  </svg>
+                </div>
+                <div class="contact-item__body">
+                  <span class="contact-item__label">LOCATION</span>
+                  <span class="contact-item__value">Kerala, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons & Editable Social Profile Links -->
+            <div class="contact-actions glass-card">
+              <h3 class="contact-actions__title">Direct Channels</h3>
+
+              <div class="contact-buttons">
+                <a href="mailto:pmurshid6002@gmail.com?subject=Portfolio%20Inquiry%20-%20Cloud%20%26%20DevOps" class="btn btn--primary" data-interactive>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="M3 7l9 6 9-6"/>
+                  </svg>
+                  <span>Email Me</span>
+                </a>
+
+                <!--
+                  EDITABLE PLACEHOLDER: Replace href="https://www.linkedin.com" below
+                  with your actual LinkedIn profile URL, e.g. https://www.linkedin.com/in/your-username
+                  and remove data-placeholder="true".
+                -->
+                <a
+                  id="linkedin-link"
+                  href="https://www.linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--secondary"
+                  data-placeholder="true"
+                  data-interactive
+                >
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+
+                <!--
+                  EDITABLE PLACEHOLDER: Replace href="https://github.com" below
+                  with your actual GitHub profile URL, e.g. https://github.com/your-username
+                  and remove data-placeholder="true".
+                -->
+                <a
+                  id="github-link"
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--secondary"
+                  data-placeholder="true"
+                  data-interactive
+                >
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+
+              <p class="placeholder-note">
+                GitHub &amp; LinkedIn links are ready for your profile URLs in <code>index.html</code> (<code>#github-link</code> &amp; <code>#linkedin-link</code>) or <code>js/script.js</code>.
+              </p>
+            </div>
+          </div>
+
+          <!-- Email Draft Composer -->
+          <div class="contact-form-wrap glass-card reveal" data-delay="120">
+            <h3 class="contact-form__title">Compose an Email</h3>
+            <p class="contact-form__note">
+              Submitting opens a pre-filled email draft to <strong>pmurshid6002@gmail.com</strong> in your default mail client.
+            </p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input id="sender-name" name="name" type="text" placeholder="Enter your name" required autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Your Email</label>
+                <input id="sender-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subject</label>
+                <input id="sender-subject" name="subject" type="text" placeholder="Entry-level Cloud / DevOps opportunity" required>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" data-interactive>
+                <span>Open Email Draft</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo">MURSHID<span class="accent">.P</span></span>
+        <p>Aspiring Cloud &amp; DevOps Engineer · Kerala, India</p>
+      </div>
+
+      <div class="footer__meta">
+        <p>Cloud &amp; DevOps Portfolio · HTML5 · CSS3 · Vanilla JS</p>
+        <p>&copy; <span id="current-year"></span> Muhammed Murshid P</p>
+      </div>
+
+      <a href="#home" class="back-to-top" aria-label="Back to top" data-interactive>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div
+    id="project-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog glass-card">
+      <button
+        type="button"
+        id="modal-close-btn"
+        class="modal__close"
+        aria-label="Close project details"
+        data-interactive
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal__media">
+        <img id="modal-image" src="images/project-whitecard.png" alt="">
+      </div>
+
+      <div class="modal__body">
+        <span id="modal-eyebrow" class="project-card__eyebrow"></span>
+        <h3 id="modal-title" class="modal__title"></h3>
+        <p id="modal-description" class="modal__desc"></p>
+
+        <h4 class="modal__subhead">Key Features</h4>
+        <ul id="modal-features" class="modal__features"></ul>
+
+        <h4 class="modal__subhead">Technologies Used</h4>
+        <div id="modal-tags" class="project-card__tags"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
